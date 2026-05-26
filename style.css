@@ -1,0 +1,25 @@
+.slots{
+    display:grid;
+    grid-template-columns:repeat(2,150px);
+    gap:20px;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.available{
+    background:green;
+    color:white;
+    padding:20px;
+}
+
+.occupied{
+    background:red;
+    color:white;
+    padding:20px;
+}
+
+.reserved{
+    background:orange;
+    color:white;
+    padding:20px;
+}
